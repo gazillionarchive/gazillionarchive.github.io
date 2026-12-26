@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>1.41 on Gazillion Archive</title>
+		<link>https://gazillionarchive.github.io/version-history/2015/v41/</link>
+		<description>Recent content in 1.41 on Gazillion Archive</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+			<copyright>This website is not affiliated with Gazillion or any other rights holder. All trademarks are properties of their respective owners.</copyright>
+		
+		
+			<atom:link href="https://gazillionarchive.github.io/version-history/2015/v41/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v41/1.41.0.138/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v41/1.41.0.138/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-183-patch-notes&#34;&gt;Marvel Heroes 2015 1.83 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-183-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;winter-event&#34;&gt;Winter Event&lt;a class=&#34;anchor&#34; href=&#34;#winter-event&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Celebrate the holiday season in Marvel Heroes 2015 by giving the gift of beatdowns to those special supervillains on your list!&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Winter Spirit Buffs&lt;/strong&gt; - Get into the holiday spirit with buffs that display a snowflake above your hero! These buffs drop anywhere in game - collect 5 snowflake buffs to receive a holiday lootsplosion!&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Cosmic Cheer&lt;/strong&gt; - Cosmic prestige leveling speed is doubled for the duration of the event! In addition, all XP, SIF and RIF values are boosted server-side by 100%!&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Winter Wonderland&lt;/strong&gt; - Midtown Manhattan &amp;amp; Industry City Patrols have posted a severe weather warning, but this hasn’t slowed the supervillains down! Be sure to bundle up!&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Stocking Stuffers&lt;/strong&gt; - Log in each day for special holiday gifts!&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;The above event bonuses will run until &lt;strong&gt;December 31st!&lt;/strong&gt; In addition, we’ll be running the following events alongside the holiday bonuses:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v41/1.41.0.153/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v41/1.41.0.153/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-183a-patch-notes&#34;&gt;Marvel Heroes 2015 1.83a Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-183a-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;bug-fixes&#34;&gt;Bug Fixes&lt;a class=&#34;anchor&#34; href=&#34;#bug-fixes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The weekly G.L.F. mission “Jungle to Jungle” has been temporarily disabled. Players that were previously stuck on this mission will be able to acquire a new weekly G.L.F. mission on their next login.&lt;/p&gt;&#xA;&lt;p&gt;Individual Reavers in the “Marsh Marauders” Danger Room Scenario mission will now drop a Progression Orb upon defeat.&lt;/p&gt;&#xA;&lt;p&gt;Fixed an issue preventing the Danger Room Scenario Utility affix to generate extra Health Orbs from working correctly.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v41/1.41.0.428/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v41/1.41.0.428/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-184-patch-notes&#34;&gt;Marvel Heroes 2015 1.84 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-184-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;minor-changes--bug-fixes&#34;&gt;Minor Changes &amp;amp; Bug Fixes&lt;a class=&#34;anchor&#34; href=&#34;#minor-changes--bug-fixes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The Headwalkers required for the G.L.F. Daily Mission A.I.M. City Rampage now appear correctly in Industry City Patrol.&lt;/p&gt;&#xA;&lt;p&gt;Fixed an issue where objects and characters could spawn inside terrain.&lt;/p&gt;&#xA;&lt;p&gt;Added confirm on purchase notifications to Danger Room vendor artifacts/uniques/rings.&lt;/p&gt;&#xA;&lt;p&gt;Changed Danger Room vendor artifacts/uniques/rings to not clone on purchase, requiring the vendor to refresh for new items to show up.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v41/1.41.0.533/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v41/1.41.0.533/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-185-patch-notes&#34;&gt;Marvel Heroes 2015 1.85 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-185-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;danger-room-changes&#34;&gt;Danger Room Changes&lt;a class=&#34;anchor&#34; href=&#34;#danger-room-changes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;&lt;strong&gt;Bamboo Forest:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Civilian Extraction: Increased the amount of progression awarded per rescuing a civilian group.&lt;/li&gt;&#xA;&lt;li&gt;Relic Hunt: Reduced the amount of progression provided for finding an &amp;rsquo;empty&amp;rsquo; pile by a moderate amount, but greatly increased the amount provided for finding the &amp;lsquo;correct&amp;rsquo; bone pile and eliminating the relic carrier.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Marsh:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Mutate Guardian Takedown: Increased progression orbs awarded per Guardian kill.&lt;/li&gt;&#xA;&lt;li&gt;Ruins Assault: Ruins are no longer filled with just Swamp Speakers (which had their HP reduced) but rather a varied mix of elite Mutates. Increased progression orbs awarded per Elite target kill.&lt;/li&gt;&#xA;&lt;li&gt;Summoning the Beast: Increased progression orbs rewarded upon mission completion.&lt;/li&gt;&#xA;&lt;li&gt;Marsh Marauders: Increased progression orb amount awarded per mission target killed.&lt;/li&gt;&#xA;&lt;li&gt;Dino Hunt: Increased progression orb amount awarded per mission target killed.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;A.I.M. Facility:&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

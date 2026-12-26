@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>1.39 on Gazillion Archive</title>
+		<link>https://gazillionarchive.github.io/version-history/2015/v39/</link>
+		<description>Recent content in 1.39 on Gazillion Archive</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+			<copyright>This website is not affiliated with Gazillion or any other rights holder. All trademarks are properties of their respective owners.</copyright>
+		
+		
+			<atom:link href="https://gazillionarchive.github.io/version-history/2015/v39/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v39/1.39.0.158/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v39/1.39.0.158/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-176-patch-notes&#34;&gt;Marvel Heroes 2015 1.76 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-176-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;event-halloween&#34;&gt;Event: Halloween&lt;a class=&#34;anchor&#34; href=&#34;#event-halloween&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Halloween Comes to Marvel Heroes 2015!&lt;/p&gt;&#xA;&lt;p&gt;Don&amp;rsquo;t have a Halloween party to go to? That&amp;rsquo;s no problem, join ours! We&amp;rsquo;re kicking off our Halloween event early, so come join us for some Halloween fun!&lt;/p&gt;&#xA;&lt;p&gt;We&amp;rsquo;ve made sure to decorate for the occasion and the Avengers Tower hub has been covered in Halloween decorations including cobwebs, pumpkins and candy bowls. Some prankster even TP&amp;rsquo;d the Quinjet!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v39/1.39.0.240/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v39/1.39.0.240/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-177-patch-notes&#34;&gt;Marvel Heroes 2015 1.77 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-177-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;armor-incursion&#34;&gt;A.R.M.O.R. Incursion&lt;a class=&#34;anchor&#34; href=&#34;#armor-incursion&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;This week’s event is the A.R.M.O.R. Incursion! The event begins &lt;strong&gt;Friday, November 6th&lt;/strong&gt; and runs through &lt;strong&gt;November 13th!&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;During the A.R.M.O.R. Incursion event a 100% XP bonus is active! This bonus is applied server-side and is further multiplied by other XP boosts you may have active.&lt;/p&gt;&#xA;&lt;p&gt;All the details about the A.R.M.O.R. Incursion event can be found here:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://forums.marvelheroes.com/discussion/230763/a-r-m-o-r-incursion-event-information?new=1&#34;&gt;https://forums.marvelheroes.com/discussion/230763/a-r-m-o-r-incursion-event-information?new=1&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Note: Some aspects of Mystic Mayhem (enemies in Midtown &amp;amp; affix) have been disabled preemptively due to these needing a game build.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v39/1.39.0.295/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v39/1.39.0.295/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-178-patch-notes&#34;&gt;Marvel Heroes 2015 1.78 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-178-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;hero-changes&#34;&gt;Hero Changes&lt;a class=&#34;anchor&#34; href=&#34;#hero-changes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;&lt;strong&gt;Blade&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Base movement speed increased&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Deadly Dash&lt;/strong&gt; - Animation revised to allow for smoother chained activations.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Long-Lived&lt;/strong&gt; - Passive health on hit now applies half of its effect to non-melee powers. Offensive bonuses increased 20%.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;In Control&lt;/strong&gt; - Now completely prevents Thirst generation and increases the base duration of The Serum&amp;rsquo;s active effect by 2 seconds. This makes activating The Serum more about the active effect and less about maintaining the passive effect of the specialization.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Never Sated&lt;/strong&gt; - When Starving, spirit restoration on hit corrected to have a 1s internal cooldown rather than 0.5s. Amount restored increased to 15 (up from 6). When 10 stacks are reached, The Serum will now become highlighted on the power bar.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;The Serum&lt;/strong&gt; - Passively provides a boost to Maximum Health. Healing increased to 15% + 30% while Starving. Restores 20% of maximum spirit per activation for all builds. Damage, attack and movement speed buffs increased to 20%.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Advanced Technique&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;1st) Invisibility removed, animation adjusted. Invulnerability duration and time available to perform the combo increased to 6s. Invulnerability now kicks in immediately on activation and nearby enemies become stunned in terror. Animation corrected to be from in-combat (not drawing or sheathing sword), and sped up.&lt;/li&gt;&#xA;&lt;li&gt;2nd) Spin damage increased, radius increased. Animation sped up.&lt;/li&gt;&#xA;&lt;li&gt;3rd) Final hit removed from animation, additional hit added to flourish (still 3 hits). Total damage increased.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;My Namesake&lt;/strong&gt; - Final knife now always delivers a Brutal Strike. Animation time of the spin-kick portion sped up.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Toxin-Loaded Gauntlets&lt;/strong&gt; - Tooltip for immobilize mechanic added. This power immobilized enemies directly in front of Blade on activation but this was not listed on the tooltip.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Party Crasher&lt;/strong&gt; - Pose before jumping removed.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>1.16 on Gazillion Archive</title>
+		<link>https://gazillionarchive.github.io/version-history/classic/v16/</link>
+		<description>Recent content in 1.16 on Gazillion Archive</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+			<copyright>This website is not affiliated with Gazillion or any other rights holder. All trademarks are properties of their respective owners.</copyright>
+		
+		
+			<atom:link href="https://gazillionarchive.github.io/version-history/classic/v16/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/classic/v16/1.16.0.27/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/classic/v16/1.16.0.27/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-202-patch-notes&#34;&gt;Marvel Heroes 2.02 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-202-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;This small patch focuses on adding a new hero to the Marvel Heroes roster, new UI improvements, including a pet slot, various item upgrades and new unique items, the first early round of PVP Beta tuning, bug fixes, performance improvements and a large upgrade to the summoned ally system.&lt;/p&gt;&#xA;&lt;h2 id=&#34;new-hero-gambit&#34;&gt;New Hero: Gambit!&lt;a class=&#34;anchor&#34; href=&#34;#new-hero-gambit&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The Ragin’ Cajun has been added to Marvel Heroes! Gambit offers players the option of melee, ranged or hybrid gameplay with his martial arts and kinetically charged card powers.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/classic/v16/1.16.0.96/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/classic/v16/1.16.0.96/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-203-patch-notes&#34;&gt;Marvel Heroes 2.03 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-203-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;This patch is a relatively small one, focusing primarily on fixing bugs.&lt;/p&gt;&#xA;&lt;h3 id=&#34;gambit&#34;&gt;Gambit&lt;a class=&#34;anchor&#34; href=&#34;#gambit&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Fixed a bug in Gambit&amp;rsquo;s attribute progression.&lt;/p&gt;&#xA;&lt;p&gt;Gambit will no longer automatically receive a respec upon logging in before level 5.&lt;/p&gt;&#xA;&lt;p&gt;Various tooltip changes to improve clarity.&lt;/p&gt;&#xA;&lt;h3 id=&#34;loki&#34;&gt;Loki&lt;a class=&#34;anchor&#34; href=&#34;#loki&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Using Loki&amp;rsquo;s Ultimate no longer causes a Respec.&lt;/p&gt;&#xA;&lt;h3 id=&#34;rocket-raccoon&#34;&gt;Rocket Raccoon&lt;a class=&#34;anchor&#34; href=&#34;#rocket-raccoon&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Rocket Raccoon&amp;rsquo;s Burrow animations have been corrected.&lt;/p&gt;&#xA;&lt;h3 id=&#34;squirrel-girl&#34;&gt;Squirrel Girl&lt;a class=&#34;anchor&#34; href=&#34;#squirrel-girl&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Squirrel Love will now properly trigger on all squirrel attacks.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/classic/v16/1.16.0.205/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/classic/v16/1.16.0.205/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-patch-notes-204&#34;&gt;Marvel Heroes Patch Notes 2.04&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-patch-notes-204&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;This week brings another minor patch as we ramp up to the next release which will contain additional Asgard content, Ghost Rider, the DPS rework, and more.&lt;/p&gt;&#xA;&lt;h2 id=&#34;enemy-changes&#34;&gt;Enemy Changes&lt;a class=&#34;anchor&#34; href=&#34;#enemy-changes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Sauron&amp;rsquo;s channeled heal and Bullseye&amp;rsquo;s &amp;ldquo;Take Cover&amp;rdquo; attacks can once again be avoided by breaking line-of-sight, as intended.&lt;/p&gt;&#xA;&lt;h2 id=&#34;hero-changes&#34;&gt;Hero Changes&lt;a class=&#34;anchor&#34; href=&#34;#hero-changes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Loki&amp;rsquo;s Ultimate stat buff no longer persists forever.&lt;/p&gt;&#xA;&lt;h2 id=&#34;item-changes&#34;&gt;Item Changes&lt;a class=&#34;anchor&#34; href=&#34;#item-changes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Team X Utility Belt (Wolverine Unique): Sabretooth’s damage has been increased and the delay between his attacks reduced.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/classic/v16/1.16.0.280/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/classic/v16/1.16.0.280/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-205-patch-notes&#34;&gt;Marvel Heroes 2.05 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-205-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;asgard-event&#34;&gt;Asgard Event&lt;a class=&#34;anchor&#34; href=&#34;#asgard-event&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The Asgard Event rewards have been granted. For the Eyes of Asgard, we&amp;rsquo;re adding a method to craft a few more for the top donators in a future patch.&lt;/p&gt;&#xA;&lt;h2 id=&#34;mission-changes&#34;&gt;Mission Changes&lt;a class=&#34;anchor&#34; href=&#34;#mission-changes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;There are brand new Legendary Quests, some of which will bring you to Norway!&lt;/p&gt;&#xA;&lt;h2 id=&#34;item-changes&#34;&gt;Item Changes&lt;a class=&#34;anchor&#34; href=&#34;#item-changes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Crystal of Kadavus and Advanced Crystal of Kadavus now properly proc on hit with a basic attack instead of on any hit.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

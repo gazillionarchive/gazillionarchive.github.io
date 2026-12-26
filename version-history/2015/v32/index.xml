@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>1.32 on Gazillion Archive</title>
+		<link>https://gazillionarchive.github.io/version-history/2015/v32/</link>
+		<description>Recent content in 1.32 on Gazillion Archive</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+			<copyright>This website is not affiliated with Gazillion or any other rights holder. All trademarks are properties of their respective owners.</copyright>
+		
+		
+			<atom:link href="https://gazillionarchive.github.io/version-history/2015/v32/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v32/1.32.0.114/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v32/1.32.0.114/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-138-patch-notes&#34;&gt;Marvel Heroes 2015 1.38 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-138-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;event-midtown-madness&#34;&gt;Event: Midtown Madness&lt;a class=&#34;anchor&#34; href=&#34;#event-midtown-madness&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The Omega Event will wrap up tonight at Midnight PST, and Midtown Madness will begin!&lt;/p&gt;&#xA;&lt;p&gt;Bosses in Midtown Manhattan will drop a Midtown Madness box which contains all kinds of loot, including a chance at Midtown specific Uniques, artifacts and rings!&lt;/p&gt;&#xA;&lt;p&gt;Midtown Fortune cards also drop from bosses during Midtown Madness. These can drop Cosmic Rings, Epic Team-Up Gear, Epic Insignias, Random Cosmic Medallions, special Midtown Uniques, and have a very rare chance to drop a Random Costume or Ultimate Upgrade Token!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v32/1.32.0.166/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v32/1.32.0.166/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-139-patch-notes&#34;&gt;Marvel Heroes 2015 1.39 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-139-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;other-changes&#34;&gt;Other Changes&lt;a class=&#34;anchor&#34; href=&#34;#other-changes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Damage from thrown environment objects has been tripled! Use the environment to your advantage, throwing cars, exploding barrels, and even trash cans!&lt;/p&gt;&#xA;&lt;h2 id=&#34;bug-fixes&#34;&gt;Bug Fixes&lt;a class=&#34;anchor&#34; href=&#34;#bug-fixes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Fixed a bug which would cause the Currency Tab in the Character Sheet to display the wrong amount of a currency (Cosmetic only, your actual amount was not changed)&lt;/p&gt;&#xA;&lt;p&gt;Fixed some issues with the Russian localization to support the Russian launch of Marvel Heroes 2015.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v32/1.32.0.205/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v32/1.32.0.205/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-140-patch-notes&#34;&gt;Marvel Heroes 2015 1.40 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-140-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;saint-patricks-day-event&#34;&gt;Saint Patrick’s Day Event&lt;a class=&#34;anchor&#34; href=&#34;#saint-patricks-day-event&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;A brand new version of the Saint Patrick&amp;rsquo;s Day Event has come to Marvel Heroes 2015!&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Lucky Clover Buffs&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Lucky XP Buff - 77%!&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Pick up Lucky power-ups and you&amp;rsquo;ll enjoy a shining Four-leaf clover above your head and an icon on your buff bar that offers you a chance to defeat a specific boss to receive special gifts!&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;When you defeat that boss, you&amp;rsquo;ll receive a special St. Patrick’s Day loot bonus that includes high chances at Uniques and other highly sought after loot, as well as fun and festive items! The power-up goes away once you receive the Lucky Holiday loot.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;You can receive guaranteed Lucky power-ups from the first completed Shared Quests of the Day.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Additionally, St. Patrick’s day themed credit items will drop everywhere, as well as Legendary Pieces of Rainbow!&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Collect three Legendary Pieces of Rainbow and craft a legendary item - the Pot of Gold of Cassidy Keep! This crafting recipe can be found under “Misc.” recipes. We’ll also be giving these pieces of Rainbow as daily gifts through the weekend!&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;There will be very lucky 77% XP, RIF, and SIF server side boosts for the duration of the event!&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v32/1.32.0.265/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v32/1.32.0.265/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-141-patch-notes&#34;&gt;Marvel Heroes 2015 1.41 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-141-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;event-big-ten-has-returned&#34;&gt;Event: Big Ten Has Returned!&lt;a class=&#34;anchor&#34; href=&#34;#event-big-ten-has-returned&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The Big Ten has returned! Eight different pieces of awesomeness, including our recurring events, a Fortune Card Mission, Play with the Devs (with special codes!), and more!&lt;/p&gt;&#xA;&lt;h3 id=&#34;1-cosmic-chaos&#34;&gt;1. Cosmic Chaos&lt;a class=&#34;anchor&#34; href=&#34;#1-cosmic-chaos&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Cosmic Worldstones can drop from any enemy in the game!&lt;/li&gt;&#xA;&lt;li&gt;Cosmic Terminal bosses drop double loot!&lt;/li&gt;&#xA;&lt;li&gt;Doubled leveling rate for Cosmic Prestige&lt;/li&gt;&#xA;&lt;li&gt;Cosmic Worldstone caches will drop from bosses and X-Defense and Holo-Sim End Chests&lt;/li&gt;&#xA;&lt;li&gt;Increased chance of Doop Rune dropping&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;2-operation-omega&#34;&gt;2. Operation Omega&lt;a class=&#34;anchor&#34; href=&#34;#2-operation-omega&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Shared Quests reward Omega Files and double Omega orbs&lt;/li&gt;&#xA;&lt;li&gt;Omega leveling is 24% faster&lt;/li&gt;&#xA;&lt;li&gt;Daily Quest from Coulson&lt;/li&gt;&#xA;&lt;li&gt;Enemies can drop Omega Drives&lt;/li&gt;&#xA;&lt;li&gt;Server side bonuses of XP, RIF and SIF start at 24% and increase by an additional 24% each day.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;3-armor-incursion&#34;&gt;3. A.R.M.O.R. Incursion&lt;a class=&#34;anchor&#34; href=&#34;#3-armor-incursion&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;[Note: We are still working on improvements to the A.R.M.O.R. Event. These will launch with it&amp;rsquo;s updates in the future, but we wanted to give players who have been waiting a chance to earn the A.R.M.O.R. rewards.]&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

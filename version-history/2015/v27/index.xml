@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>1.27 on Gazillion Archive</title>
+		<link>https://gazillionarchive.github.io/version-history/2015/v27/</link>
+		<description>Recent content in 1.27 on Gazillion Archive</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+			<copyright>This website is not affiliated with Gazillion or any other rights holder. All trademarks are properties of their respective owners.</copyright>
+		
+		
+			<atom:link href="https://gazillionarchive.github.io/version-history/2015/v27/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v27/1.27.0.148/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v27/1.27.0.148/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-120-patch-notes&#34;&gt;Marvel Heroes 2015 1.20 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-120-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;This is a large patch with many, many improvements to heroes and systems, game-wide.&lt;/p&gt;&#xA;&lt;p&gt;Thanks to all the testers who helped the daily iterations on the patch and the developers who worked hard to make it happen!&lt;/p&gt;&#xA;&lt;h2 id=&#34;cosmic-chaos-event&#34;&gt;Cosmic Chaos Event!&lt;a class=&#34;anchor&#34; href=&#34;#cosmic-chaos-event&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;We’re happy to announce that Cosmic Chaos has returned!&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Cosmic Bosses Drop Double Loot&lt;/strong&gt; - All cosmic Terminal bosses, every time.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Cosmic Questions Answered&lt;/strong&gt; - What is the answer to Life, The Universe and Everything? The answer is a 42% server-side multiplicative boost to Rare Item Find, Special Item Find and Experience for all your heroes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v27/1.27.0.171/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v27/1.27.0.171/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-120a&#34;&gt;Marvel Heroes 2015 1.20a&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-120a&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;patch-overview&#34;&gt;Patch Overview&lt;a class=&#34;anchor&#34; href=&#34;#patch-overview&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Today&amp;rsquo;s patch is an &amp;ldquo;emergency&amp;rdquo; patch in order to address our client crash issue in addition to other issues discovered once the patch went live.&lt;/p&gt;&#xA;&lt;h2 id=&#34;changes&#34;&gt;Changes&lt;a class=&#34;anchor&#34; href=&#34;#changes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Fixed the crash issue.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Psylocke will no longer be targeted by enemies after being stealthed by Psionic Projection.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Psylocke will no longer deal two packets of damage with each hit via the Deadly Assassin toggle.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Psylocke token is now back on the Eternity Splinter Vendor&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Psylocke&amp;rsquo;s Shadow Dash internal cooldown reduced to a quarter of a second (down from half a second) to controls feel crisper.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Ghost Rider&amp;rsquo;s Ultimate, Hell on Wheels, will now correctly apply stacks of Hellfire to enemies&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Cooldown on Worldstone Cache reduced to .5 seconds.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Odin’s Bounty Boost and Eternity Splinter Boost potions fixed to now work correctly&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Cyclops Strike Team - Angel power damage fixed to represent 4 hits.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Day 99 item will now roll at high level (Item Grade 63).&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Nova will no longer roll Physical damage on some of his items.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Nova&amp;rsquo;s Nova Shield now resets to full when Nova enters a new region.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Doop Overlord&amp;rsquo;s health has been increased. It was previously much lower than his Generals!&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Cosmic Bosses will drop less Medkits (they were previously flooding inventories of those running Cosmic Terminals). [There seems to be an issue where they are dropping none for some players - we are investigating.]&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/2015/v27/1.27.0.218/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/2015/v27/1.27.0.218/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-2015-121-patch-notes&#34;&gt;Marvel Heroes 2015 1.21 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-2015-121-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;halloween-comes-to-marvel-heroes&#34;&gt;Halloween Comes To Marvel Heroes&lt;a class=&#34;anchor&#34; href=&#34;#halloween-comes-to-marvel-heroes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Old Hallow’s Eve is upon us, and Marvel Heroes 2015 is getting into the spooky spirit!&lt;/p&gt;&#xA;&lt;p&gt;31% server-side boost to everything - SIF, RIF and Experience!&lt;/p&gt;&#xA;&lt;p&gt;Visit the Avengers Tower Hub to check out the festive decorations!&lt;/p&gt;&#xA;&lt;p&gt;Festive pumpkins are dropping in-game and can be sold for credits!&lt;/p&gt;&#xA;&lt;p&gt;New &lt;strong&gt;Trick or Treat power-ups&lt;/strong&gt; can drop from any enemy:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

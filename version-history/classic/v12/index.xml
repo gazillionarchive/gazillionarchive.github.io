@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>1.12 on Gazillion Archive</title>
+		<link>https://gazillionarchive.github.io/version-history/classic/v12/</link>
+		<description>Recent content in 1.12 on Gazillion Archive</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+			<copyright>This website is not affiliated with Gazillion or any other rights holder. All trademarks are properties of their respective owners.</copyright>
+		
+		
+			<atom:link href="https://gazillionarchive.github.io/version-history/classic/v12/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/classic/v12/1.12.0.307/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/classic/v12/1.12.0.307/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-12-patch-notes&#34;&gt;Marvel Heroes 1.2 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-12-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;a class=&#34;anchor&#34; href=&#34;#overview&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;This patch represents a major step forward in the combat and item system for Marvel Heroes. With a complete retuning of survivability and defense across the board.&lt;/p&gt;&#xA;&lt;p&gt;As our design philosophy suggests, we concentrated on identifying the most effective powers and buffing the rest of the powers and heroes to that top-damage range.&lt;/p&gt;&#xA;&lt;p&gt;Heroes and powers have received significant upgrades as well as items. You now have more incentive and payoff for using loot close to your level and will receive greatly increased survivability from items with defense.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/classic/v12/1.12.0.413/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/classic/v12/1.12.0.413/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-121-patch-notes&#34;&gt;Marvel Heroes 1.21 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-121-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;overall-patch-summary&#34;&gt;Overall Patch Summary&lt;a class=&#34;anchor&#34; href=&#34;#overall-patch-summary&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Today’s weekly patch has a few small buffs to loot and experience in various areas of the game, a few bug fixes, buffs to a few unique items and several performance upgrades.&lt;/p&gt;&#xA;&lt;p&gt;We are working towards our monthly large patch that will include X-Defense, Hero Synergy System, Luke Cage, Prestige System, Team Insignias, the Iron Man upgrade, more unique items and many more changes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/classic/v12/1.12.0.514/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/classic/v12/1.12.0.514/</guid>
+				<description>&lt;h1 id=&#34;marvel-heroes-v122-patch-notes&#34;&gt;Marvel Heroes v1.22 Patch Notes&lt;a class=&#34;anchor&#34; href=&#34;#marvel-heroes-v122-patch-notes&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;Patch 1.22 is a small weekly patch with many quality-of-life improvements. It contains many item, hero, and enemy changes many of which were based on community feedback. We’ve also included many small bug fixes and performance upgrades.&lt;/p&gt;&#xA;&lt;p&gt;As an additional feature, we have activated “X-Defense” on live servers as an open beta test. Although the mode is not completely finished and not fully tuned, it’s in a fine state for players to test and just have a fun challenge.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

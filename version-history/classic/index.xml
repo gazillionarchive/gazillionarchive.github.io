@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Classic Era on Gazillion Archive</title>
+		<link>https://gazillionarchive.github.io/version-history/classic/</link>
+		<description>Recent content in Classic Era on Gazillion Archive</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+			<copyright>This website is not affiliated with Gazillion or any other rights holder. All trademarks are properties of their respective owners.</copyright>
+		
+		
+			<atom:link href="https://gazillionarchive.github.io/version-history/classic/index.xml" rel="self" type="application/rss+xml" />
+	</channel>
+</rss>

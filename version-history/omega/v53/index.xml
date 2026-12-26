@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>1.53 on Gazillion Archive</title>
+		<link>https://gazillionarchive.github.io/version-history/omega/v53/</link>
+		<description>Recent content in 1.53 on Gazillion Archive</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+			<copyright>This website is not affiliated with Gazillion or any other rights holder. All trademarks are properties of their respective owners.</copyright>
+		
+		
+			<atom:link href="https://gazillionarchive.github.io/version-history/omega/v53/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://gazillionarchive.github.io/version-history/omega/v53/1.53.0.203/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://gazillionarchive.github.io/version-history/omega/v53/1.53.0.203/</guid>
+				<description>&lt;h2 id=&#34;stage-0---account&#34;&gt;Stage 0 - Account&lt;a class=&#34;anchor&#34; href=&#34;#stage-0---account&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Does your account load?&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Are you able to change between regions through the waypoints, backsliding and NPCs?&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;stage-1---items&#34;&gt;Stage 1 - Items&lt;a class=&#34;anchor&#34; href=&#34;#stage-1---items&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;We&amp;rsquo;ve made a lot of changes to items:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Crafting has been rebuilt from the ground up. Experiment with this! Additionally you should have retained you current level of experience with the new crafters.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Medallions - Medallions have been updated, and simplified. More complex Unique Medallions and rings still exist, but Medallions now respect the rarity system.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Danger Room Merits no longer drop from the Danger Room. Instead, items on the vendor can now drop in the scenarios themselves. However, for the time being the vendor will remain so you can purchase items with your earned merits.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Achievements - We&amp;rsquo;ve &amp;ldquo;retired&amp;rdquo; some, but does it look like we missed anything?&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Uru-forged items have been retired. Currently in your inventory you&amp;rsquo;ll notice many of your old Uru-Forged Armor pieces. These are meant to be keepsakes, or sold at your discretion. Runewords have been redesigned and are now Enhancements. Enhancements can be applied to your Slot 3 Armor through the Scientist.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Unique items will no longer drop for your Slots 1 - 5 Armor Items. These are also no longer being supported or updated. With this change comes the introduction of Omega Items.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Legendaries have been update to adhere to the new Keyword System. The Legendary vendor now holds several new legendary items as well, at both ilvl 70 and ilvl80. With this being such a huge change we have updated the Refund recipe to grant you back the full 1000 Legendary Marks (up from 800) during this transitional period. After a length of time, these recipes will be retired.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Costumes are no longer actual equppable items, and will have been converted to unlocks in the new costume closet feature. As mentioned in one of the previous Friday threads, there should also be some conversion of duplicate costumes into bonus costume unlocks on your account (at a ratio of 3 duplicates to 1 new costume unlock, with any remainder of duplicates resulting in 1 additional costume unlock).&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>
