@@ -315,6 +315,8 @@ const pages = [
     "/historical-sources/press-releases/2017-04-21-marvel-heroes-omega-playstation4-closed-beta-begins-today-couch-co-op-announced/",
     "/historical-sources/press-releases/2017-05-23-marvel-heroes-omega-enters-open-beta-on-playstation-4/",
     "/historical-sources/press-releases/2017-06-30-marvel-heroes-omega-now-live-on-xbox-one-and-playstation-4/",
+    "/historical-sources/press-releases/2018-06-21-trion-worlds-acquires-gazillion-assets-plans-to-expand-publishing-partnerships/",
+    "/historical-sources/press-releases/2018-10-22-gamigo-ag-acquires-us-publisher-and-game-developer-trion-worlds-inc/",
     "/historical-sources/press-releases/",
     "/book.min.00e9a14cedc523b3f6e4e4a86d7644aad6b712bbb1f272a9a54502b930d4d08f.css",
   
